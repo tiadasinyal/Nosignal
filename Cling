@@ -14,6 +14,49 @@
 
 =====================TV=========================
 
+#EXTINF:-1 data-source="Manual" group-title="TV" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_7vx2webw/landscape_carousel_hdpi.webp" tvg-uid="3e1dd97bde291b13d849ee9b09b6de2e",Cinemax
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=dash
+
+#EXTINF:-1 data-source="Manual" group-title="TV" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_xgdr0qbd/landscape_carousel_hdpi.webp" tvg-uid="457561e83dfc130dbd55728fd9823314",HBO
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=dash
+
+#EXTINF:-1 data-source="Manual" group-title="TV" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_qqui53si/landscape_carousel_hdpi.webp" tvg-uid="2e0407df8084b2390a472282483f90b8",HBO Family
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=dash
+
+#EXTINF:-1 data-source="Manual" group-title="TV" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_k7eh4erk/landscape_carousel_hdpi.webp" tvg-uid="547981a71bf89db3e711268fd9217fb8",HBO Hits
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=dash
+
+#EXTINF:-1 data-source="Manual" group-title="TV" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_s6bo567h/landscape_carousel_hdpi.webp" tvg-uid="cb8d59ae6e1dfa9b838bc337f0af95ec",HBO Signature
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=dash
+
+#EXTINF:-1 tvg-uid="ea368a442851c7c94a202de74cad522" data-source="Mac Portal 24" group-title="TV" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/2020-12/0ed674b5022860c2e32d34a5dd36b7a.png",MY: HBO FHD
+http://tv.cloudcdn.me/live.ts?channelId=132169&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+#EXTINF:-1 tvg-uid="4763296cbb8d415551e9e4b4ef609897" data-source="Mac Portal 24" group-title="TV" tvg-logo="",MY: HBO Family FHD
+http://tv.cloudcdn.me/live.ts?channelId=93779&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+#EXTINF:-1 tvg-uid="805235c3d9f50d1d3f1146bd18c4679c" data-source="Mac Portal 24" group-title="TV" tvg-logo="",MY: HBO Hits FHD
+http://tv.cloudcdn.me/live.ts?channelId=132168&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+#EXTINF:-1 tvg-uid="60d0e7d1a65f321c7a4806e12760e5f0" data-source="Mac Portal 24" group-title="TV" tvg-logo="",MY: HBO Signature FHD
+http://tv.cloudcdn.me/live.ts?channelId=93744&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+#EXTINF:-1 tvg-uid="3b9e5a792aca7061c3656c1adc38db77" data-source="Mac Portal 24" group-title="TV" tvg-logo="http://s3.13ns.net:2052/portal/picon/2020-12/25ab65a39a10d628b5c9319b423b6497.png",MY: HITS FHD
+http://tv.cloudcdn.me/live.ts?channelId=93767&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+#EXTINF:-1 tvg-uid="b66bd3334c41eccf94d6d9f20cb0c4" data-source="Mac Portal 24" group-title="TV" tvg-logo="http://s3.13ns.net:2052/portal/picon/2020-12/652a9e2547c9b24a5a2b0eb16b43a1f1.png",MY: HITS Movies FHD
+http://tv.cloudcdn.me/live.ts?channelId=132162&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
 #EXTINF:-1 tvg-id="nsert.id@SD" group-title="TV" tvg-logo="https://images.indihometv.com/images/channels/image_ch_insert.png",!nsert
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
